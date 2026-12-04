@@ -48,4 +48,4 @@ Then open the local address shown in the terminal, which ends in /react-qa-knowl
 
 ## Author
 
-Built by [fixedbits](https://github.com/fixedbits) front-end devleoper based in Utah.
+Built by [fixedbits](https://github.com/fixedbits) front-end developer based in Utah.
